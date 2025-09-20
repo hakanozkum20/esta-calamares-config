@@ -48,6 +48,8 @@ git commit -m "update"
 if grep -q main .git/config; then
 	echo "Using main"
 		git push -u origin main
+	fi
+	
 #branch=$(git rev-parse --abbrev-ref HEAD)
 #git push -u origin "$branch"
 
